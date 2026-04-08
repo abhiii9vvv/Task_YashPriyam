@@ -17,17 +17,8 @@
 
 ## 📸 Application Showcase
 
-*(Add your screenshots here before submitting!)*
+<img width="1599" height="788" alt="image" src="https://github.com/user-attachments/assets/6ef2e1a5-3ee6-4e33-becc-addd8f293072" />
 
-<div align="center">
-  <img src="https://via.placeholder.com/800x450/161b27/6366f1?text=Home+Page+%28Dark+Mode%29" alt="Home Page Dark" width="49%" />
-  <img src="https://via.placeholder.com/800x450/f8fafc/4f46e5?text=Home+Page+%28Light+Mode%29" alt="Home Page Light" width="49%" />
-</div>
-<br />
-<div align="center">
-  <img src="https://via.placeholder.com/800x450/161b27/6366f1?text=Real-time+WebSocket+Search" alt="Real-time Search" width="49%" />
-  <img src="https://via.placeholder.com/800x450/161b27/6366f1?text=List+View+Layout" alt="List View" width="49%" />
-</div>
 
 ---
 
