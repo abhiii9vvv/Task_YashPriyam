@@ -26,8 +26,7 @@
 
 | Service | URL |
 |---------|-----|
-| **Frontend** | _[Add your Vercel URL here]_ |
-| **Backend API** | _[Add your Render URL here]_ |
+| **Frontend** |(https://abhinav-task-yash-priyam.vercel.app/)|
 
 ---
 
