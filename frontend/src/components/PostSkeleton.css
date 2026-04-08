@@ -1,0 +1,69 @@
+.post-skeleton {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.post-skeleton__header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.post-skeleton__avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.post-skeleton__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.post-skeleton__title {
+  height: 18px;
+  width: 85%;
+  border-radius: 4px;
+  margin-top: 0.25rem;
+}
+
+.post-skeleton__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+.post-skeleton__line {
+  height: 12px;
+  border-radius: 3px;
+}
+
+/* Shimmer Animation */
+.shimmer {
+  background: var(--skeleton-bg);
+  background-image: linear-gradient(
+    90deg,
+    var(--skeleton-bg) 0px,
+    var(--skeleton-hl) 40px,
+    var(--skeleton-bg) 80px
+  );
+  background-size: 600px;
+  animation: shimmer 1.5s infinite linear;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}

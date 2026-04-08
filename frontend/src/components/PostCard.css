@@ -1,0 +1,127 @@
+.post-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  cursor: default;
+}
+
+.post-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+}
+
+.post-list--list .post-card {
+  flex-direction: row;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.post-list--list .post-card:hover {
+  transform: translateX(4px);
+}
+
+.post-card__header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.post-list--list .post-card__header {
+  flex-shrink: 0;
+  width: 150px;
+}
+
+.post-card__avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #fff;
+  flex-shrink: 0;
+  letter-spacing: 0;
+}
+
+.post-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  flex: 1;
+}
+
+.post-card__copy {
+  background: transparent;
+  border: none;
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  margin-left: auto;
+  opacity: 0;
+  transition: opacity 0.2s ease, color 0.2s ease;
+  padding: 0 0.5rem;
+}
+
+.post-card:hover .post-card__copy {
+  opacity: 1;
+}
+
+.post-card__copy:hover {
+  color: var(--accent);
+}
+
+.post-list--list .post-card__title,
+.post-list--list .post-card__body {
+  margin: 0;
+}
+
+.post-list--list .post-card__title {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.post-list--list .post-card__body {
+  display: none;
+}
+
+.post-card__user {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.post-card__id {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.post-card__title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.4;
+  margin: 0;
+  text-transform: capitalize;
+}
+
+.post-card__body {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
